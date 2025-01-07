@@ -1,5 +1,8 @@
 package com.andresmarnez.tournamentmanagementserviceapi.exception;
 
+import lombok.Getter;
+
+@Getter
 public class TournamentManagementServiceException extends Exception{
 
     private final ErrorType errorType;
@@ -9,7 +12,4 @@ public class TournamentManagementServiceException extends Exception{
         this.errorType = errorType;
     }
 
-    public ErrorType getErrorType() {
-        return errorType;
-    }
 }
