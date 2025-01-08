@@ -2,8 +2,8 @@ package com.andresmarnez.tournamentmanagementserviceapi.model;
 
 import com.andresmarnez.tournamentmanagementserviceapi.model.card.Color;
 import com.andresmarnez.tournamentmanagementserviceapi.model.card.Subtype;
+import com.andresmarnez.tournamentmanagementserviceapi.model.card.Supertype;
 import com.andresmarnez.tournamentmanagementserviceapi.model.card.Type;
-import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
@@ -23,7 +23,7 @@ public class Card {
     @NotNull
     public String name;
     @NotNull
-    public Set<Type> supertypes;
+    public Set<Supertype> supertypes;
     @NotNull
     public Set<Type> types;
     @NotNull
