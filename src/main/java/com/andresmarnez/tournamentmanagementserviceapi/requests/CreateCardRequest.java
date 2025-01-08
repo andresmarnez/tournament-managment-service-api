@@ -3,6 +3,7 @@ package com.andresmarnez.tournamentmanagementserviceapi.requests;
 import com.andresmarnez.tournamentmanagementserviceapi.model.Money;
 import com.andresmarnez.tournamentmanagementserviceapi.model.card.Color;
 import com.andresmarnez.tournamentmanagementserviceapi.model.card.Subtype;
+import com.andresmarnez.tournamentmanagementserviceapi.model.card.Supertype;
 import com.andresmarnez.tournamentmanagementserviceapi.model.card.Type;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
@@ -23,7 +24,7 @@ public class CreateCardRequest {
     @NotNull
     public String name;
     @NotNull
-    public Set<Type> supertypes;
+    public Set<Supertype> supertypes;
     @NotNull
     public Set<Type> types;
     @NotNull
