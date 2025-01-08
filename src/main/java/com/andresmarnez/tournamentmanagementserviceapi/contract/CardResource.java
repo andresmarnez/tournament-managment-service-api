@@ -5,6 +5,7 @@ import com.andresmarnez.tournamentmanagementserviceapi.model.CardId;
 import com.andresmarnez.tournamentmanagementserviceapi.requests.CardFilters;
 import com.andresmarnez.tournamentmanagementserviceapi.requests.CreateCardRequest;
 import com.andresmarnez.tournamentmanagementserviceapi.responses.CardResponse;
+import jakarta.validation.Valid;
 import jakarta.ws.rs.*;
 import jakarta.ws.rs.core.MediaType;
 
@@ -27,5 +28,5 @@ public interface CardResource {
     @Path("/")
     @Produces(MediaType.APPLICATION_JSON)
     @Consumes(MediaType.APPLICATION_JSON)
-    CardId saveCard(CreateCardRequest card) throws CardResourceException;
+    CardId saveCard(@Valid CreateCardRequest card) throws CardResourceException;
 }
