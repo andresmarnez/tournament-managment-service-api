@@ -6,7 +6,6 @@ import com.andresmarnez.tournamentmanagementserviceapi.model.CardId;
 import com.andresmarnez.tournamentmanagementserviceapi.requests.CardFilters;
 import com.andresmarnez.tournamentmanagementserviceapi.requests.CreateCardRequest;
 import jakarta.validation.Valid;
-import jakarta.ws.rs.ApplicationPath;
 import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.GET;
@@ -18,7 +17,7 @@ import jakarta.ws.rs.core.MediaType;
 import java.util.List;
 import java.util.UUID;
 
-@ApplicationPath("/cards")
+@Path("/cards")
 public interface CardResource {
 
     @GET
