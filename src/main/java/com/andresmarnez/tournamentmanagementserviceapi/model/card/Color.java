@@ -1,12 +1,13 @@
 package com.andresmarnez.tournamentmanagementserviceapi.model.card;
 
 public enum Color {
-    B,
-    G,
-    I,
-    N,
-    R,
-    U,
-    W
+    B("BLACK"),
+    G("GREEN"),
+    R("RED"),
+    U("BLUE"),
+    W("WHITE");
 
+    Color(String name) {
+
+    }
 }
