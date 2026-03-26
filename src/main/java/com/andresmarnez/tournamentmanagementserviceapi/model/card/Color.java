@@ -7,7 +7,13 @@ public enum Color {
     U("BLUE"),
     W("WHITE");
 
-    Color(String name) {
+    private final String colorName;
 
+    Color(String colorName) {
+        this.colorName = colorName;
+    }
+
+    public String getColorName() {
+        return colorName;
     }
 }
